@@ -1,0 +1,11 @@
+pandas
+pymongo
+pyresparser
+resume_parser
+scikit-learn
+flask
+spacy
+numpy
+seaborn
+xgboost
+blinker

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/result.css">
+    <title>Predicted Personality</title>
+
+</head>
+<body>
+    <h1>Predicted Personality</h1>
+    <body>
+        
+        <form action = "{{url_for('result',name= sName,cv=cv,list = [openness,neuroticism,conscientiousness,agreeableness,extraversion])}}"></form>
+        <label>Name: {{ a1 }}</label><br><br>
+        <label>Age: {{ ag }}</label><br><br>
+        <label>Personality Predicted : {{ s[1] }} </label><br><br>
+        <label>Parsed data: {{ s[0] }}</label><br>
+        <form action="/dashboard" method="get">
+            <button type="submit">Done</button>
+        </form>
+        <footer>
+            <p>&copy; 2023 Career Predictor. All rights reserved.</p>
+          </footer>
+</body>
+</html>
